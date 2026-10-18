@@ -1,86 +1,246 @@
-# Week 1 – Generative AI & LLM Development
+# Skill Nexis – Generative AI & LLM Development Internship
 
 ## Overview
-This repository contains the Week 1 assignment and mini project for the Generative AI & LLM Development program at Skill Nexis.
 
-The work focuses on understanding language models, prompt design, and evaluating AI-generated outputs through a practical text summarization project.
+This repository contains the assignments, mini-projects, and major project completed as part of the four-week Generative AI & LLM Development internship program at Skill Nexis.
 
-## Topics Covered
-- Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI
-- What language models predict
-- Tokens, context windows, and embeddings
-- Pretraining, instruction tuning, and inference
-- Transformers and attention
-- Prompt structure, examples, and output constraints
-- Hallucinations and checking generated answers
+The program focuses on understanding language models, designing effective prompts, training small language models, implementing semantic search and Retrieval-Augmented Generation (RAG), and developing AI applications using educational documents.
 
-## Assignment 1: Prompt Design & Evaluation
-The assignment covers the following tasks:
+The repository organizes the learning activities and practical implementations completed throughout the four weeks.
 
-1. Explain tokens, context windows, inference, and hallucinations.
-2. Write prompts for summarization, extraction, classification, and question answering.
-3. Compare basic prompts with improved prompts on ten examples.
-4. Record correctness and instruction-following errors.
-5. Explain the differences between prompting, Retrieval-Augmented Generation (RAG), and fine-tuning.
+## Internship Objectives
 
-## Mini Project 1: AI Text Summarizer
+- Understand the fundamentals of generative AI and language models.
+- Develop skills in prompt design and evaluation.
+- Learn text tokenization, encoding, and language model training.
+- Understand embeddings, semantic similarity, and document retrieval.
+- Implement question-answering applications using educational documents.
+- Evaluate AI-generated responses for correctness and reliability.
+- Develop and document an interactive AI application.
 
-### Project Description
-The AI Text Summarizer is a Python-based application developed in Google Colab. It uses an existing pretrained language model to generate shorter summaries of longer text passages while retaining their main information.
+## Weekly Learning Activities
 
-### Model Used
-**DistilBART – `sshleifer/distilbart-cnn-12-6`**
+### Week 1 – Generative AI & Language Model Fundamentals
 
-DistilBART is a pretrained transformer-based summarization model. It generates summaries by identifying important information from the input text and expressing it in a shorter form.
+**Topics Covered**
+- Artificial intelligence, machine learning, deep learning, and generative AI.
+- Language model prediction.
+- Tokens, context windows, and embeddings.
+- Pretraining, instruction tuning, and inference.
+- Transformers and attention.
+- Prompt structure, examples, and output constraints.
+- Hallucinations and checking generated answers.
 
-The model is loaded using the Hugging Face Transformers library.
+**Assignment 1: Prompt Design & Evaluation**
 
-### Features
-- Accepts text input from the user.
-- Generates a short summary of the provided text.
-- Supports a requested summary length.
-- Handles empty input.
-- Handles excessively long input through input length checks and processing limits.
-- Evaluates five input-summary examples for factual accuracy.
+The assignment involves:
+- Explaining tokens, context windows, inference, and hallucinations.
+- Designing prompts for summarization, extraction, classification, and question answering.
+- Comparing basic prompts with improved prompts on ten examples.
+- Recording correctness and instruction-following errors.
+- Explaining the differences between prompting, RAG, and fine-tuning.
 
-### Technologies Used
-- Python
-- Google Colab
-- Hugging Face Transformers
-- PyTorch
-- DistilBART
+**Mini Project 1: AI Text Summarizer**
 
-### Project Workflow
-1. Install the required Python libraries.
-2. Load the pretrained summarization model.
-3. Accept text and the requested summary length.
-4. Generate a summary using the model.
-5. Display the original text and generated summary.
-6. Evaluate five examples by checking whether their summaries preserve the original facts.
+Build a Python notebook using an existing text-generation or summarization model.
 
-### Evaluation
-Five examples are used to assess the factual accuracy of the generated summaries.
+Required features:
+- Accept text input and produce a short summary.
+- Support a requested summary length.
+- Handle empty or excessively long input.
+- Evaluate five examples for factual accuracy.
+
+Deliverables:
+- Working notebook.
+- Five input-summary examples.
+- Evaluation results.
+- Explanation of the model and prompts used.
+
+### Week 2 – Creating a Small Language Model
+
+**Topics Covered**
+- Preparing a text dataset.
+- Character-level tokenization.
+- Vocabulary creation and encoding/decoding.
+- Next-token prediction and bigram language models.
+- Training loss and validation loss.
+- Sampling generated text.
+- Conceptual introduction to self-attention.
+
+**Assignment 2: Language Model Training**
+
+The assignment involves:
+- Preparing a small public-domain or openly licensed text dataset.
+- Building a character vocabulary.
+- Implementing text encoding and decoding.
+- Creating separate training and validation data.
+- Training a bigram language model and recording its losses.
+- Comparing generated samples before and after training.
+
+**Mini Project 2: Character-Level Text Generator**
+
+Create a small model that generates names or short text patterns from a starter character or sequence.
+
+Deliverables:
+- Training notebook.
+- Saved model.
+- Training and validation loss results.
+- Ten generated samples.
+
+### Week 3 – Embeddings, Semantic Search & RAG
+
+**Topics Covered**
+- Text embeddings and similarity.
+- Extracting text from PDFs.
+- Dividing documents into chunks.
+- Retrieving relevant passages.
+- Retrieval-Augmented Generation (RAG).
+- Returning source references.
+- Handling questions that documents cannot answer.
+
+**Assignment 3: Document Retrieval Evaluation**
+
+The assignment involves:
+- Extracting text from a small PDF.
+- Creating chunks with page references.
+- Generating embeddings.
+- Retrieving relevant passages for ten questions.
+- Comparing two chunk sizes.
+- Recording whether the retrieved passages contain the answer.
+
+**Mini Project 3: Chat with Your Notes**
+
+Build a question-answering tool for one study document.
+
+Required features:
+- Load a text-based PDF and accept a question.
+- Retrieve relevant passages.
+- Generate an answer using those passages.
+- Display source page numbers.
+- Return "I could not find this in the document" when evidence is insufficient.
+
+Deliverables:
+- Working code or notebook.
+- Sample PDF.
+- Ten test questions with retrieval results.
+- Sample answers with page references.
+
+### Week 4 – AI Application Development & Major Project
+
+**Topics Covered**
+- Connecting retrieval and generation to a user interface.
+- Maintaining chat history without mixing document sources.
+- Prompt templates and response formatting.
+- Handling unsupported questions.
+- Testing hallucinations and misleading document instructions.
+- Basic latency measurement and error handling.
+- Application documentation and demonstration.
+
+**Assignment 4: AI Assistant Evaluation**
+
+Create a 20-question test set and evaluation report.
+
+The test set includes:
+- Ten questions directly answered in the documents.
+- Five questions requiring information from multiple passages.
+- Five questions whose answers are absent.
 
 The evaluation records:
-- Original input text
-- Generated summary
-- Factual accuracy result
+- Answer correctness.
+- Source accuracy.
+- Response time.
+- Whether the assistant appropriately declines unsupported questions.
 
-The summaries are reviewed to determine whether they retain the important information without introducing incorrect facts.
+**Major Project: AI Study & Knowledge Assistant**
 
-## How to Run
-1. Open the project notebook in Google Colab.
-2. Run the installation and model-loading cells.
-3. Run the summarization function.
-4. Enter a paragraph and the desired summary length when prompted.
-5. Run the five-example evaluation cells to review the generated summaries.
+Build an assistant that answers questions using a collection of course notes or educational documents.
 
-## Learning Outcomes
-- Understand the basic concepts of Generative AI and language models.
-- Learn how pretrained models can be used for text summarization.
-- Practice writing prompts and controlling model output.
-- Understand the importance of checking AI-generated information for factual accuracy.
-- Gain practical experience using Python and Hugging Face Transformers.
+Required features:
+- Load at least three text-based documents.
+- Ask questions through a Gradio chat interface.
+- Return answers with document and page references.
+- Generate a summary of a selected document.
+- Generate five practice questions from supplied material.
+- Handle missing information and invalid uploads.
+- Include the 20-question evaluation report.
+
+**Project Workflow**
+1. Load educational PDF documents.
+2. Extract text and page information.
+3. Divide extracted text into smaller chunks.
+4. Generate embeddings for document chunks.
+5. Retrieve relevant passages based on user questions.
+6. Generate answers using retrieved document content.
+7. Generate summaries and practice questions.
+8. Display results through a Gradio interface.
+9. Evaluate the assistant using the 20-question test set.
+
+**Submission Requirements**
+- Source code.
+- Dependency file.
+- README.
+- Sample documents.
+- Evaluation report.
+- Two-to-three-minute demonstration.
+
+## Technologies and Tools
+
+The program introduces or uses the following technologies and concepts across its weekly activities:
+
+- Python
+- Jupyter Notebook / Google Colab
+- Text tokenization and vocabulary creation
+- Language model training
+- Embeddings and cosine similarity
+- Retrieval-Augmented Generation (RAG)
+- PDF text extraction
+- Hugging Face Transformers
+- Sentence Transformers
+- PyTorch
+- Gradio
+
+The specific tools and libraries used may vary between individual assignments and projects.
+
+## Evaluation and Testing
+
+The internship projects involve evaluating language model outputs and application behavior.
+
+Evaluation activities include:
+- Comparing basic and improved prompts.
+- Recording language model training and validation losses.
+- Comparing generated text before and after training.
+- Evaluating document retrieval using ten questions.
+- Comparing document chunk sizes.
+- Testing direct-answer, multi-passage, and absent-answer questions.
+- Checking answer correctness and source references.
+- Recording response time and unsupported-question handling.
+
+## Repository Structure
+
+```text
+Skill-Nexis-LLM-Development/
+├── Week1/
+│   ├── Assignment1/
+│   └── MiniProject1/
+├── Week2/
+│   ├── Assignment2/
+│   └── MiniProject2/
+├── Week3/
+│   ├── Assignment3/
+│   └── MiniProject3/
+├── Week4/
+│   ├── Assignment4/
+│   └── MajorProject/
+│       ├── AI_Study_Knowledge_Assistant.ipynb
+│       ├── sample_documents/
+│       └── evaluation_report/
+└── README.md
+```
+
+The directory structure is a suggested organization for the internship deliverables. Add the actual notebooks, source files, sample documents, and reports to their corresponding folders.
 
 ## Conclusion
-This Week 1 project combines fundamental concepts of Generative AI with practical implementation and evaluation. The AI Text Summarizer demonstrates how a pretrained language model can be used to shorten text and why generated outputs should be checked for accuracy.
+
+The four-week Generative AI & LLM Development internship provides practical exposure to prompt engineering, language model training, text generation, semantic search, RAG, and AI application development.
+
+The weekly assignments and projects demonstrate the progression from understanding language model fundamentals to developing and evaluating an interactive AI Study & Knowledge Assistant.
